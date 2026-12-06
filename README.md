@@ -2,8 +2,9 @@
 
 British arcade fruit machines for Android, played with virtual credits.
 
-- Six original machines, each in its own era: Cherry Royale, Neon Ladder, Crown Jewels, Scarab Gold, Seaside Spinner and Platinum Club
-- Holds, honest nudges, feature trails, cash pots, eight features and a fair gamble on every win
+- Ten original machines: Cherry Royale, Neon Ladder, Crown Jewels, Scarab Gold, Seaside Spinner, Platinum Club, and four full-glass pub machines - Big Dipper, Cash Vault, Gold Rush Club and Lucky Twelve
+- Full-glass machines fill the screen like the real glass, with trails, banks, lamp sets, offers, Test Your Strength, repeat ladders, a giant Higher or Lower and a four-reel, five-line club machine
+- Holds, honest nudges, feature trails, cash pots and a fair gamble on every win
 - Real-world payout percentages, compensated or random, shown and changeable in each machine's Engineer's key
 - Stats, 25 trophies, daily challenges and Engineer's notes on the hidden tricks
 - Virtual credits only: nothing to buy and nothing to win. For adults, 18+
