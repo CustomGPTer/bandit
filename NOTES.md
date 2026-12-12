@@ -1,7 +1,8 @@
-Bandit 1.1.1 - easier top-ups.
+Bandit 1.1.2 - nudge in a number.
 
-- Tap the money at the top, in the arcade or in any machine, for a short note: where your money is, how the free top-up works, and a machine you can afford to try next (picked from those you have played least).
-- The free top-up now comes when you have less than £1 left anywhere (it was 5p), and brings you back to exactly £20 in all.
-- The out-of-credit card now appears inside the machines as well as in the arcade, so it can no longer be missed.
+- Big Dipper: a number nudged onto the win line now moves the car that many squares round the trail and plays the square it lands on. Like a nudged-in win, it uses up any nudges left.
+- When nudges can reach a win, the way to it never passes a number, so a number can't take the win away.
+- The payout is unchanged at 84%.
+- Engineer's notes explain nudging numbers in.
 
 Installs over earlier versions and keeps your credit, stats and trophies.
