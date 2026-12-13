@@ -12,13 +12,55 @@
 
 Bandit plays ten original British fruit machines, from a 1993 pub classic to a members' club jackpot machine, four of them full-glass pub machines, with holds, nudges, feature trails, cash pots and a fair gamble. Virtual credits only: nothing to buy, nothing to win, and it cannot go online.
 
-- Ten original machines: Cherry Royale, Neon Ladder, Crown Jewels, Scarab Gold, Seaside Spinner, Platinum Club, and four full-glass pub machines - Big Dipper, Cash Vault, Gold Rush Club and Lucky Twelve
-- Full-glass machines fill the screen like the real glass, with trails, banks, lamp sets, offers, Test Your Strength, repeat ladders, a giant Higher or Lower and a four-reel, five-line club machine
-- Holds, honest nudges, feature trails, cash pots and a fair gamble on every win
-- Real-world payout percentages, compensated or random, shown and changeable in each machine's Engineer's key
-- Stats, 25 trophies, daily challenges and Engineer's notes on the hidden tricks
-- Virtual credits only: nothing to buy and nothing to win. For adults, 18+
-- No internet permission, no adverts, no tracking
+### Ten machines
+
+- **Cherry Royale:** 1993 pub machine, 20p a game, £6 jackpot. Chrome cabinet, holds after nudges.
+- **Neon Ladder:** 1999 pub machine, 30p a game, £15 jackpot, with a neon feature ladder.
+- **Crown Jewels:** Modern Category C, 20p to £1 a game, jackpot up to £100 at £1.
+- **Scarab Gold:** 2012 Category C, 50p or £1 a game, jackpot up to £70 at £1.
+- **Seaside Spinner:** Seafront Category D, 5p or 10p a game, jackpot up to £5 at 10p.
+- **Platinum Club:** Members' club machine, £1 or £2 a game, jackpot up to £400 at £2.
+- **Big Dipper:** 1998 full-glass pub machine, 20p a game, £10 jackpot. Numbers on the reels move a coaster round the trail, with Test Your Strength, the Water Chute repeat ladder and Coconut Shy.
+- **Cash Vault:** Full-glass Category C, 20p to £1 a game, jackpot up to £100. Gold and silver banks, Pick Me cups and the Safe Cracker offer.
+- **Gold Rush Club:** Full-glass club machine, £1 or £2 a game, jackpot up to £400. Four reels, five win lines and a wild.
+- **Lucky Twelve:** Full-glass quiz-show machine, 20p to £1 a game, jackpot up to £100, built round a giant Higher or Lower.
+
+### Real fruit machine play
+
+- **Holds:** Hold any reels for the next spin, with the dummy holds and hold-led wins of the real thing.
+- **Honest nudges:** A nudge only ever offers a win the reels can reach. No fake near misses.
+- **Feature trail:** Stars and the number reel, or numbers printed on the reels, move you up the trail to cash, nudges, free spins and features.
+- **Sixteen features:** Cash, Nudge Win, Win Spins, Mega Hold, Reel Skill, Pick a Box, Streak, Hi-Lo, Test Your Strength, repeat ladders, Ride Over, Boost, Add Again, mystery squares, box offers and banks.
+- **Cash pot:** A pot that builds as you play and pays out when the stars line up.
+- **Fair gamble:** Gamble any win up the ladder. The odds are exactly fair: on average you neither gain nor lose.
+
+### How the machines work
+
+- **Real payout percentages:** Each machine pays back between 80% and 86% over time, like real ones, shown on its paytable.
+- **Compensated or random:** Compensated machines keep a bank and pay out when it is full; random ones decide each game on its own. Each machine is labelled.
+- **Engineer's key:** Change any machine's payout percentage and mode, reset its stats or clear its memory.
+- **Engineer's notes:** A handbook of how fruit machines really work, and the tricks the old cabinets hide.
+
+### Look and sound
+
+- **Era cabinets:** Each machine is drawn in its own era: chrome, neon, gold and seafront cabinets, and full-glass machines that fill the screen, with lamps, dot-matrix displays and meters. Pinch the glass to look closer.
+- **Smooth reels:** Motion-blurred reels that brake into place like the real mechanics, at a steady frame rate.
+- **Sound:** Coin drops, reel stops, nudges and payouts, plus a jingle and an attract tune for each machine. Pub ambience is optional and off.
+- **Haptics:** Feel the reels stop and the coins land.
+
+### Progress
+
+- **Stats:** Games played, money staked and paid back, real payout percentage and biggest win, for each machine and the whole arcade.
+- **25 trophies:** For jackpots, features, nudges, gambles and more.
+- **Daily challenges:** Three new challenges every day, worked out on the phone.
+
+### Played responsibly
+
+- **18+ check:** Bandit asks you to confirm you are 18 or over, and says clearly that no real money is involved.
+- **Break reminder:** A reminder after an hour of play, or the time you choose.
+- **Auto-spin:** Off until you turn it on, and it stops for every hold, nudge and feature.
+- **Accessibility:** Reduced flashing, larger text, a left-handed layout and TalkBack labels.
+- **Phones and tablets:** Upright on phones, sideways on tablets.
 
 ## Download the Bandit APK
 
