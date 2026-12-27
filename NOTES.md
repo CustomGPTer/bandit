@@ -1,8 +1,8 @@
-## Bandit 1.1.5
+## Bandit 1.1.6
 
-- Auto spin stops when another app is in use beside Bandit
-- The bars at the top and bottom stay hidden after a dialog or another app
-- The break reminder starts again after half an hour away, so yesterday's play isn't counted
-- A keyboard or gamepad now shows which button is chosen
+- Now in eleven languages: English, French, Spanish, German, Italian, Portuguese (Brazil), Russian, Turkish, Hindi, Indonesian and Simplified Chinese.
+- Choose yours in Settings, under Language. Bandit starts in English, and Automatic follows your phone's language.
 
 Installs over the earlier version and keeps everything.
+
+Download Bandit.apk below, or from https://torusapps.com/bandit/
