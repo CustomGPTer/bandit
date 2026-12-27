@@ -47,6 +47,7 @@ Bandit plays ten original British fruit machines, from a 1993 pub classic to a m
 - **Smooth reels:** Motion-blurred reels that brake into place like the real mechanics, at a steady frame rate.
 - **Sound:** Coin drops, reel stops, nudges and payouts, plus a jingle and an attract tune for each machine. Pub ambience is optional and off.
 - **Haptics:** Feel the reels stop and the coins land.
+- **Eleven languages:** English, French, Spanish, German, Italian, Portuguese (Brazil), Russian, Turkish, Hindi, Indonesian and Simplified Chinese. Pick one in Settings > Language, or choose Automatic to follow your phone.
 
 ### Progress
 
